@@ -1,4 +1,10 @@
-## Hi there 👋
+Hi, I'm Mayank 👋
+
+🎓 BSc in Data Science & AI  
+💻 Interested in Data Analytics & AI Applications  
+📊 Skilled in Python, SQL, Excel, Data Visualization  
+
+Currently building real-world data projects to solve business problems.
 
 <!--
 **mayanknotreal19/mayanknotreal19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
